@@ -6,13 +6,11 @@ import "bootstrap/dist/css/bootstrap.min.css";
 
 function App() {
   return (
-    <>
-      <div className="container d-flex flex-column justify-content-center">
-        <Navbar />
-        <FormSection />
-        <Footer />
-      </div>
-    </>
+    <div className="bg-white min-vh-100 d-flex flex-column">
+      <Navbar />
+      <FormSection />
+      <Footer />
+    </div>
   );
 }
 
