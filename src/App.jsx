@@ -6,7 +6,12 @@ import "bootstrap/dist/css/bootstrap.min.css";
 
 function App() {
   return (
-    <div className="bg-white min-vh-100 d-flex flex-column">
+    <div  style={{
+        minHeight: "100vh",
+        background:
+          "linear-gradient(135deg, #4e54c8, #8f94fb)",
+        paddingBottom: "40px",
+      }} >
       <Navbar />
       <FormSection />
       <Footer />

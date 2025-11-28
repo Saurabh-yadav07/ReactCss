@@ -1,7 +1,7 @@
 import React from "react";
 const FormSection = () => {
   return (
-    <section className="d-flex justify-content-center mt-5">
+    <section className="d-flex justify-content-center align-items-center my-5">
       <form className="p-4 border rounded shadow-sm" style={{ width: "320px" }}>
         <input
           type="text"
